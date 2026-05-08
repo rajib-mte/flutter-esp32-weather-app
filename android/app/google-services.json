@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "146965775607",
+    "project_id": "flutter-esp32-weather-app",
+    "storage_bucket": "flutter-esp32-weather-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146965775607:android:d24d44c698242390263ff2",
+        "android_client_info": {
+          "package_name": "com.example.esp32_weather_station"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqYiVb_lAP7-YuhdeLIzMTqQbsu8vJ8Hg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
